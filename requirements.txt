@@ -1,5 +1,8 @@
-apache-airflow-providers-google==8.0.0
-facebook-business==13.0.0
-mysql-connector-python==8.0.24
-paramiko==2.8.1
-pg8000==1.29.2
+apache-airflow>=2.2,<3
+apache-airflow-providers-amazon>=5.0.0
+apache-airflow-providers-google>=8.0.0
+facebook-business>=13.0.0
+mysqlclient>=2.1.0
+paramiko>=2.8.1,<4
+pg8000>=1.29.2
+pysftp>=0.2.9
